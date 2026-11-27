@@ -1,0 +1,18 @@
+{
+  "name": "parallel-ai",
+  "owner": {
+    "name": "Parallel AI, Inc.",
+    "email": "support@withparallel.ai"
+  },
+  "metadata": {
+    "description": "MIT-licensed Google Ads deterministic audit MCP server, rules, and workflow skills maintained by Parallel AI (withparallel.ai).",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "google-ads-audit-mcp",
+      "source": "./plugins/google-ads-audit-mcp",
+      "description": "Local zero-OAuth, read-only Google Ads CSV export cleaner, 30.4x budget pacing calculator, and negative-keyword collision auditor via MCP."
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "withparallel-google-ads-audit"
+version = "0.1.0"
+description = "Zero-dependency deterministic Python CLI, library, and read-only MCP stdio server from Parallel AI (withparallel.ai) for Google Ads CSV export parsing, 30.4x budget pacing, and negative keyword collision checks."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [
+  { name = "Parallel AI", email = "support@withparallel.ai" }
+]
+keywords = ["google-ads", "ppc", "gaql", "budget-pacing", "negative-keywords", "ai-agents", "marketing-analytics"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Internet :: WWW/HTTP",
+  "Topic :: Office/Business :: Financial",
+]
+
+[project.urls]
+Homepage = "https://www.withparallel.ai/tools"
+Documentation = "https://www.withparallel.ai/research/google-ads-ai-agent-benchmark-2027"
+Repository = "https://github.com/parallel-ai-inc/google-ads-audit-mcp"
+"Free Web Tools" = "https://www.withparallel.ai/tools"
+"Google Ads Agent Skills" = "https://www.withparallel.ai/skills"
+
+[project.scripts]
+withparallel-google-ads-audit = "parallel_google_ads_audit.mcp_server:main"
+parallel-google-ads-audit = "parallel_google_ads_audit.mcp_server:main"
+parallel-gads-audit = "parallel_google_ads_audit.cli:main"
+parallel-gads-audit-mcp = "parallel_google_ads_audit.mcp_server:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

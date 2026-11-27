@@ -1,0 +1,24 @@
+{
+  "name": "google-ads-audit-mcp",
+  "displayName": "Parallel AI Google Ads Audit",
+  "version": "0.1.0",
+  "description": "MIT-licensed local zero-OAuth Google Ads audit MCP server and deterministic workflow skills for 30.4x monthly budget pacing, negative-keyword collision checks, and UI CSV export cleaning.",
+  "author": {
+    "name": "Parallel AI, Inc.",
+    "email": "support@withparallel.ai"
+  },
+  "homepage": "https://www.withparallel.ai/tools",
+  "repository": "https://github.com/parallel-ai-inc/google-ads-audit-mcp",
+  "license": "MIT",
+  "keywords": [
+    "google-ads",
+    "ppc",
+    "mcp",
+    "paid-search",
+    "budget-pacing",
+    "negative-keywords",
+    "performance-max",
+    "marketing-analytics"
+  ],
+  "logo": "assets/logo.png"
+}

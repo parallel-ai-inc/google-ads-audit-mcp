@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "withparallel-google-ads-audit": {
+      "command": "uvx",
+      "args": [
+        "withparallel-google-ads-audit"
+      ]
+    }
+  }
+}
