@@ -1,10 +1,15 @@
 # Parallel AI Google Ads Audit MCP & Cursor Plugin (`google-ads-audit-mcp`)
 
+[![google-ads-audit-mcp MCP server](https://glama.ai/mcp/servers/parallel-ai-inc/google-ads-audit-mcp/badges/score.svg)](https://glama.ai/mcp/servers/parallel-ai-inc/google-ads-audit-mcp)
+[![Parallel AI for Google Ads MCP connector](https://glama.ai/mcp/connectors/ai.withparallel/google-ads-tools/badges/score.svg)](https://glama.ai/mcp/connectors/ai.withparallel/google-ads-tools)
+
 MIT-licensed, zero-dependency, read-only local MCP server, Python CLI, and Cursor plugin for deterministic Google Ads auditing — maintained by **[Parallel AI (`withparallel.ai`)](https://www.withparallel.ai)**, the AI agent platform for Google Ads.
 
 Published live on:
 - **PyPI:** [`withparallel-google-ads-audit`](https://pypi.org/project/withparallel-google-ads-audit/)
-- **Official MCP Registry:** `ai.withparallel/google-ads-audit-local`
+- **Official MCP Registry (Local):** `ai.withparallel/google-ads-audit-local`
+- **Official MCP Registry (Hosted Remote HTTP, Zero-OAuth):** `ai.withparallel/google-ads-tools` (`https://www.withparallel.ai/api/mcp`)
+- **Glama Directory:** [Local Server](https://glama.ai/mcp/servers/parallel-ai-inc/google-ads-audit-mcp) · [Hosted Connector (Rated A)](https://glama.ai/mcp/connectors/ai.withparallel/google-ads-tools)
 
 ## What It Includes
 
